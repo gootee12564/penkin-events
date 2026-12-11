@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Реклама мероприятий в Яндекс Директе — канал Данила Пенкина</title>
+<meta name="description" content="Кейсы с цифрами: как продают билеты на концерты, стендап и спектакли через Яндекс Директ.">
+<meta property="og:title" content="Реклама мероприятий в Яндекс Директе">
+<meta property="og:image" content="img/danil.jpg">
+<meta name="theme-color" content="#14100e">
+<!-- PIXEL: датасет в кабинете «Реклама мероприятий(G)» (бывший Freeone(G)5) — вписать ID после создания -->
+<script>
+  var PIXEL_ID = "2171857813703542"; // датасет «Реклама мероприятий (G)»
+  if (PIXEL_ID) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_ID); fbq('track', 'PageView');
+  }
+</script>
+<style>
+@font-face{font-family:"Oswald";src:url("fonts/Oswald-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Golos";src:url("fonts/GolosText.ttf") format("truetype");font-weight:400 900;font-display:swap}
+:root{
+  --bg:#14100e; --bg-deep:#0b0908; --stage:#3a1d14; --card:#1f1916; --line:#3a2e28;
+  --fg:#fff7ef; --fg-2:#cdbfb3; --ticket:#ffc93c; --on-ticket:#2a1c00; --tg:#2aabee; --on-tg:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{background:var(--bg-deep)}
+body{min-height:100svh;font-family:"Golos",system-ui,sans-serif;color:var(--fg);-webkit-font-smoothing:antialiased;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),
+    linear-gradient(180deg,var(--stage) 0%,var(--bg) 46%,var(--bg-deep) 100%)}
+main{max-width:460px;margin:0 auto;padding:0 18px 30px;display:flex;flex-direction:column;gap:18px}
+.hero{position:relative;margin:0 -18px}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:1080/1121;object-fit:cover;
+  -webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}
+.name{position:absolute;left:18px;bottom:22px;padding:8px 14px;border-radius:12px;background:var(--ticket);color:var(--on-ticket);font-weight:700;font-size:16px}
+h1{font-family:"Oswald",sans-serif;font-weight:700;font-size:40px;line-height:1.05;text-transform:uppercase;letter-spacing:.2px}
+h1 span{color:var(--ticket)}
+.lead{font-size:18px;line-height:1.45;color:var(--fg-2)}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;border-radius:18px;text-decoration:none;
+  background:var(--tg);color:var(--on-tg);font-size:20px;font-weight:700}
+.cta:active{transform:scale(.98)}
+.cta svg{width:26px;height:26px;flex:none}
+.facts{display:grid;gap:10px}
+.fact{display:flex;gap:14px;align-items:center;padding:14px 16px;border-radius:18px;background:var(--card);border:1.5px solid var(--line)}
+.fact b{flex:none;width:128px;padding:8px 10px;border-radius:12px;background:var(--ticket);color:var(--on-ticket);
+  font-family:"Oswald",sans-serif;font-size:22px;font-weight:700;text-align:center;white-space:nowrap}
+.fact span{font-size:16px;line-height:1.35}
+.note{font-size:16px;line-height:1.45;color:var(--fg-2);text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="img/danil.jpg" alt="Данил Пенкин" width="1080" height="1121">
+    <div class="name">Данил Пенкин</div>
+  </div>
+  <h1>Как продавать билеты через <span>Яндекс&nbsp;Директ</span></h1>
+  <p class="lead">Мой канал для организаторов концертов, стендапа и спектаклей: показываю кейсы с реальными цифрами.</p>
+  <a class="cta go" href="https://t.me/danyapenkin"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.6.2 1.4 1.4z"/></svg>Перейти в канал</a>
+  <div class="facts">
+    <div class="fact"><b>16 500 ₽</b><span>на рекламу концерта → 1&nbsp;000&nbsp;000 показов и больше 1&nbsp;500 проданных билетов</span></div>
+    <div class="fact"><b>900 000 ₽</b><span>билетов на спектакль продали, хотя до показа оставалось всего 10 дней</span></div>
+    <div class="fact"><b>1000+</b><span>мероприятий отрекламировал: шоу, концерты, стендап, фестивали, конференции</span></div>
+  </div>
+  <p class="note">Пришлите своё мероприятие в личку — бесплатно подскажу похожий кейс и прогноз по рекламе.</p>
+  <a class="cta go" href="https://t.me/danyapenkin">Подписаться на канал →</a>
+</main>
+<script>
+  document.querySelectorAll('.go').forEach(function (go) {
+    go.addEventListener('click', function (e) {
+      if (window.fbq) {
+        e.preventDefault();
+        fbq('track', 'Contact');
+        setTimeout(function () { location.href = go.href; }, 350);
+      }
+    });
+  });
+</script>
+</body>
+</html>
